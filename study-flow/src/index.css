@@ -1,0 +1,7 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body { margin: 0; font-family: 'Poppins', sans-serif; }
+html { scroll-snap-type: y proximity; scroll-behavior: smooth; }
+.scroll-snap-align-start { scroll-snap-align: start; }
